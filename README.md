@@ -4,7 +4,7 @@
 
 ECAL Pinball is a 2D arcade pinball game with snappy flippers, glowing bumpers, and a striking red-on-black look inspired by Swiss design school posters. It plays beautifully with a keyboard on desktop and with touch on your phone or tablet — and when you're done playing the table we built, you can open the built-in editor and reshape it into your own.
 
-🎮 **Play it here:** [https://github.com/MushroomFleet/ecal-pinball-demo](https://github.com/MushroomFleet/ecal-pinball-demo)
+🎮 **Play it here:** [https://www.scuffedepoch.com/ecal-pinball-demo/](https://www.scuffedepoch.com/ecal-pinball-demo/)
 
 ---
 
